@@ -1,0 +1,7 @@
+Metode,Tahun,Parameter terpilih,Kluster,Noise (%),Silhouette,DBI
+K-Means,2022,K = 10.0,10.0,,0.5754,0.633
+K-Means,2023,K = 12.0,12.0,,0.6036,0.6259
+DBSCAN,2022,eps 3 km; MinPts 10,715.0,51.46,0.609,0.3476
+DBSCAN,2023,eps 2 km; MinPts 10,2632.0,25.91,0.2835,0.4499
+ST-DBSCAN,2022,eps 3 km; MinPts 10; 7 hari,359.0,79.02,0.4017,1.4481
+ST-DBSCAN,2023,eps 2 km; MinPts 10; 7 hari,2464.0,53.84,0.2085,1.3238

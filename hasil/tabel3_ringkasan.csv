@@ -1,0 +1,7 @@
+Metode,Tahun,Parameter,Kluster,Noise (%),Silhouette,DBI
+DBSCAN,2022,eps 1 km,265,82.58,0.7579,0.1705
+DBSCAN,2022,eps 2 km,535,67.21,0.6636,0.2722
+DBSCAN,2022,eps 3 km (terpilih),715,51.46,0.609,0.3476
+ST-DBSCAN,2023,eps temporal 7 hari,2464,53.84,0.2085,1.3238
+ST-DBSCAN,2023,eps temporal 14 hari,2467,45.49,0.2522,0.8981
+ST-DBSCAN,2023,eps temporal 30 hari,2448,35.71,0.2702,0.6143
